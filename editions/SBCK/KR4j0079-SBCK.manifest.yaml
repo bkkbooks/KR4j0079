@@ -20,14 +20,14 @@ assets:
   - {seq: 0, filename: KR4j0079_000-SBCK.yaml, hash: 'sha256:f005bdca2d9c361fd42f66b686c4c4a3f2c1c8c37919d39970c360b1ace2b30e'}
   - {seq: 1, filename: KR4j0079_001-SBCK.yaml, hash: 'sha256:e236e93b260185eef709ff634711a869384a229dd475469574a3ad45ffdadc68'}
   - {seq: 2, filename: KR4j0079_002-SBCK.yaml, hash: 'sha256:1766467d764e19b25d7cd3eb3ad1ddecd1fe42aa8ee73a73ed7975bd5187a57c'}
-  - {seq: 3, filename: KR4j0079_003-SBCK.yaml, hash: 'sha256:fea78b0d92961bb722a098f815aed47ff7467dbbd73f407e1aaab1079341727f'}
+  - {seq: 3, filename: KR4j0079_003-SBCK.yaml, hash: 'sha256:2e5c1c898b3c37f34e415c39c687e74d5a981f5660aa38cff38fccc8c32aa105'}
   - {seq: 4, filename: KR4j0079_004-SBCK.yaml, hash: 'sha256:db75ba501faae51e9adb7fab67b8db8b6e0967b5ff16851ca7eb7456256290d6'}
   - {seq: 5, filename: KR4j0079_005-SBCK.yaml, hash: 'sha256:449ff6fb5bbf066074d0b7c356628fefea3f6770c3712ae2099b6bbbbc54ddec'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR4j0079_000-SBCK.markers.yaml, hash: 'sha256:1780188ce6f0fea8a31a7259c4afa105ecc985ea2ab86973597e8f248aad6c6c'}
   - {seq: 1, role: markers, filename: assets/KR4j0079_001-SBCK.markers.yaml, hash: 'sha256:e70cd2c9b8215f1df84d2db2f4d36fbeb022c0a94c1fb588a3040a3a6b3c2595'}
   - {seq: 2, role: markers, filename: assets/KR4j0079_002-SBCK.markers.yaml, hash: 'sha256:b86ebb2c6827b2ee8c44d0d517a99f07cfe71d93eec8cf19ebf4e7de63213921'}
-  - {seq: 3, role: markers, filename: assets/KR4j0079_003-SBCK.markers.yaml, hash: 'sha256:32694c1ef801ccfd774c56a0790af3f3d26f9aaed13f16383ab855f4ff8f82a5'}
+  - {seq: 3, role: markers, filename: assets/KR4j0079_003-SBCK.markers.yaml, hash: 'sha256:dc022c61311f2cda2bb1d207d164617c8457f236ac8ce3aff6b7123921f61957'}
   - {seq: 4, role: markers, filename: assets/KR4j0079_004-SBCK.markers.yaml, hash: 'sha256:6009cbec91bf64fc6d9d2186e1e70d045272239a7d8e44fce2605e6220c6017c'}
   - {seq: 5, role: markers, filename: assets/KR4j0079_005-SBCK.markers.yaml, hash: 'sha256:2dcc8adb0d2c9df5d0166da8b04279a342886ecf3b1032d0fb66c6d7c5a45bf8'}
 table_of_contents:
@@ -66,8 +66,8 @@ table_of_contents:
     marker_id: KR4j0079_SBCK_003-1a
     span:
     - body
-    - 0
-    - 3237
+    - 315
+    - 3552
   label: juan 003
   type: section
   level: 1
@@ -91,4 +91,4 @@ table_of_contents:
   label: juan 005
   type: section
   level: 1
-hash: sha256:0da17d33e31f25d08158b02ffda695145cefe141571e8aa8c4d411c42a12e86f
+hash: sha256:e59d0c93a3ee865a1095b18edcf9ed5cd4e0603b7b8776f44b99c2ec717b2931
